@@ -1,0 +1,32 @@
+COMPUTADORAS.GRIZZO - Notas del proyecto
+=========================================
+
+Alumnos: Ignacio Grizzo y Alan Sosa
+Materia: Maquetado y Desarrollo Web
+Segunda Evaluación Parcial
+
+Descripción del proyecto:
+- Tienda online de servicio técnico de computadoras y venta de hardware.
+- Temática elegida: tecnología / computadoras.
+
+Páginas:
+- index.html      → Home con sección de servicios y productos
+- detalle.html    → Detalle de cada producto o servicio en particular.
+- contactos.html  → Página de contacto con formulario, con posibilidad de mandar mensaje.
+
+
+Paleta de colores:
+- Los colores fueron seleccionado por gusto personal.
+- Fondo principal: #f0edf5
+- Violeta oscuro (header/footer): #2a1a3e
+- Violeta medio (acento): #7c3fc5
+- Violeta claro (bordes/fondo): #d4c0f0 / #e0d4f5
+- Texto claro (sobre fondo oscuro): #c9a8f0
+
+Consideraciones de Diseño y Estrategia de Marca:
+- Estructura del Equipo y Posicionamiento: Se optó por una comunicación de marca en plural, proyectando una identidad corporativa basada en un equipo de colaboradores multidisciplinarios. Esta estrategia incrementa la percepción de solidez institucional, seriedad y profesionalismo ante el cliente.
+- Política de  Catálogo y Propiedad Intelectual: Los componentes y consumibles se presentan bajo una política de "marca blanca" o genéricos optimizados. Esta decisión responde a criterios estrictos de confidencialidad para un modelo de negocios simulado; de este modo, se evita la asociación directa con fabricantes reales y se previene cualquier intención de compra efectiva por parte de los usuarios en la web.
+- Diferenciación Comercial: El valor central de la firma radica en la experiencia acumulada y en un modelo de atención al cliente de alta fidelidad, enfocado en el asesoramiento pedagógico y paciente. Esto permite mitigar la asimetría informativa del sector técnico, ofreciendo hardware confiable y de alta relación costo-beneficio.
+Durante el proceso aprendí diversas herramientas; entre ellas, me llamó la atención el uso de &nbsp; para generar espacios en blanco en el texto. También implementé el uso de notas en un archivo de texto para registrar mis avances, borrar y planificar los siguientes pasos, una solución práctica para optimizar mi flujo de trabajo con un solo monitor. También aprendí lo que significa el elemento "textarea" que lo usé en la página contacto, para que el usuario ingrese el mensaje.
+
+
