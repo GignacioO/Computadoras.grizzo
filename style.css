@@ -39,7 +39,7 @@ header {
   height: 70px;
   border-radius: 50%;
   border: 3px solid #7c3fc5;
-  object-fit: cover;
+  /* object-fit: cover; */
 }
 
 .header-textos h1 {
@@ -85,7 +85,7 @@ nav a {
   color: #c9a8f0;
   text-decoration: none;
   padding: 14px 24px;
-  display: block;
+  /* display: block; */
   font-size: 0.85em;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -97,6 +97,42 @@ nav a:hover {
   border-bottom: 3px solid #7c3fc5;
 }
 
+/* ============================================
+   BUSCAR
+   ============================================ */
+   #buscar {
+    
+    /* max-width: 400px;  */
+    padding: 12px 20px; 
+    font-size: 16px;
+    border-radius: 8px;
+    border: solid 1px  #30303b;
+}
+
+.barra-filtros {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 60px;
+  /* flex-wrap: wrap; */
+}
+
+.barra-filtros select,
+.barra-filtros input {
+  height: 35x;
+  /* cambio ↑ */
+  padding: 0 14px;
+  border: 1px solid #30303b;
+  border-radius: 8px;
+  font-size: 16px;
+  
+}
+
+.barra-filtros input {
+  width: 100%;
+  max-width: 400px;
+}
 /* ============================================
    HERO
    ============================================ */
@@ -120,6 +156,7 @@ nav a:hover {
 }
 
 #hero a {
+  /* un poquito más abajo ↓ */
   display: inline-block;
   background-color: #7c3fc5;
   color: white;
@@ -190,7 +227,6 @@ nav a:hover {
 .tarjeta img {
   width: 100%;
   height: 180px;
-  object-fit: contain;
   display: block;
 }
 
